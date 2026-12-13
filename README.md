@@ -111,13 +111,6 @@ backend/
 - [Teslim Kontrol Listesi](docs/TESLIM_KONTROL_LISTESI.md)
 - [Postman Ekran Görüntüleri](docs/screenshots/README.md)
 
-## Postman
-
-1. Postman'i açın
-2. `postman/TaskFlow.postman_collection.json` dosyasını Import edin
-3. Collection içindeki istekleri sırayla çalıştırın
-4. CRUD sonuçlarının ekran görüntülerini `docs/screenshots/` klasörüne kaydedin
-
 ## Lisans
 
 ISC
