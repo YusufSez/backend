@@ -1,0 +1,10 @@
+{
+  "method": "DELETE",
+  "path": "/tasks/75536382-5bc3-4c14-80fc-bd880560c708",
+  "status": 200,
+  "requestBody": null,
+  "response": {
+    "success": true,
+    "message": "Görev başarıyla silindi."
+  }
+}

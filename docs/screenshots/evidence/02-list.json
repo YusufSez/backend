@@ -1,0 +1,70 @@
+{
+  "method": "GET",
+  "path": "/tasks",
+  "status": 200,
+  "requestBody": null,
+  "response": {
+    "success": true,
+    "message": "Görevler listelendi.",
+    "data": [
+      {
+        "id": "75536382-5bc3-4c14-80fc-bd880560c708",
+        "title": "Postman CRUD testi",
+        "description": "Ekleme senaryosu ekran görüntüsü için örnek görev",
+        "priority": "high",
+        "status": "pending",
+        "assignee": "musa",
+        "createdAt": "2026-12-08T17:21:11.222Z",
+        "updatedAt": "2026-12-08T17:21:11.222Z"
+      },
+      {
+        "id": "d4e5f6a7-b8c9-0123-def0-234567890123",
+        "title": "Postman test koleksiyonu oluştur",
+        "description": "CRUD ve raporlama endpointleri için Postman collection hazırla.",
+        "priority": "low",
+        "status": "pending",
+        "assignee": "can",
+        "createdAt": "2026-03-04T08:45:00.000Z",
+        "updatedAt": "2026-03-04T08:45:00.000Z"
+      },
+      {
+        "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+        "title": "Backend routing yapısını kur",
+        "description": "Express router ile /tasks ve /reports rotalarını ayır.",
+        "priority": "high",
+        "status": "in-progress",
+        "assignee": "musa",
+        "createdAt": "2026-03-03T11:15:00.000Z",
+        "updatedAt": "2026-03-04T16:00:00.000Z"
+      },
+      {
+        "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+        "title": "Logger middleware ekle",
+        "description": "Tüm istekleri method, endpoint ve zaman damgası ile kaydet.",
+        "priority": "medium",
+        "status": "completed",
+        "assignee": "ayse",
+        "createdAt": "2026-03-02T09:30:00.000Z",
+        "updatedAt": "2026-03-05T14:20:00.000Z"
+      },
+      {
+        "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+        "title": "API dokümantasyonu hazırla",
+        "description": "TASKFLOW endpointleri için örnek request/response dokümanı yazılacak.",
+        "priority": "high",
+        "status": "pending",
+        "assignee": "musa",
+        "createdAt": "2026-03-01T10:00:00.000Z",
+        "updatedAt": "2026-03-01T10:00:00.000Z"
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 10,
+      "total": 5,
+      "totalPages": 1,
+      "hasNextPage": false,
+      "hasPrevPage": false
+    }
+  }
+}

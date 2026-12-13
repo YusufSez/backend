@@ -1,0 +1,26 @@
+{
+  "method": "POST",
+  "path": "/tasks",
+  "status": 201,
+  "requestBody": {
+    "title": "Postman CRUD testi",
+    "description": "Ekleme senaryosu ekran görüntüsü için örnek görev",
+    "priority": "high",
+    "assignee": "musa",
+    "status": "pending"
+  },
+  "response": {
+    "success": true,
+    "message": "Görev başarıyla oluşturuldu.",
+    "data": {
+      "id": "75536382-5bc3-4c14-80fc-bd880560c708",
+      "title": "Postman CRUD testi",
+      "description": "Ekleme senaryosu ekran görüntüsü için örnek görev",
+      "priority": "high",
+      "status": "pending",
+      "assignee": "musa",
+      "createdAt": "2026-12-08T17:21:11.222Z",
+      "updatedAt": "2026-12-08T17:21:11.222Z"
+    }
+  }
+}
